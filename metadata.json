@@ -1,0 +1,6 @@
+{
+  "name": "Casa Bruma — Aromas y Esencias Botánicas",
+  "description": "Portafolio artesanal de aceites esenciales, brumas de ambiente, difusores y velas botánicas destiladas en pequeños lotes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
